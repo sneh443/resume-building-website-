@@ -1,0 +1,18 @@
+[
+  { "role": "Software Developer",
+    "required_skills": ["python","java","git","data structures","algorithms","sql","apis"] },
+  { "role": "Web Developer",
+    "required_skills": ["html","css","javascript","react","node","git","responsive design"] },
+  { "role": "Data Analyst",
+    "required_skills": ["excel","sql","python","pandas","data visualization","statistics"] },
+  { "role": "Machine Learning Engineer",
+    "required_skills": ["python","numpy","pandas","sklearn","deep learning","pytorch","tensorflow"] },
+  { "role": "QA Engineer",
+    "required_skills": ["testing","selenium","jira","api testing","automation","ci/cd"] },
+  { "role": "Cloud/DevOps Engineer",
+    "required_skills": ["linux","docker","kubernetes","aws","terraform","git","monitoring"] },
+  { "role": "UI/UX Designer",
+    "required_skills": ["figma","wireframing","prototyping","user research","html","css"] },
+  { "role": "Business Analyst",
+    "required_skills": ["requirements","documentation","stakeholders","sql","process modeling","jira"] }
+]

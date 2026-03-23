@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Candidate Portal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="index.html">Resume<span class="accent">Builder</span></a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a class="active" href="candidate.html">Candidate</a></li>
+      <li><a href="hr.html">HR</a></li>
+    </ul>
+  </nav>
+
+  <main class="container pad">
+    <h1>Candidate Login</h1>
+    <form class="form-grid">
+      <label>Email<input type="email" required /></label>
+      <label>Password<input type="password" required /></label>
+      <div class="row"><button class="btn primary" type="submit">Login</button></div>
+    </form>
+
+    <h2 class="pad-top">Profile Setup</h2>
+    <form class="form-grid">
+      <label>Name<input required /></label>
+      <label>Skills<input placeholder="Java, Python, SQL" /></label>
+      <label class="row">Upload Resume<input type="file" /></label>
+      <div class="row"><button class="btn outline" type="submit">Save Profile</button></div>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2025 Resume Builder</div>
+  </footer>
+</body>
+</html>

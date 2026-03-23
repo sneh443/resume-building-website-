@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume Preview</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="preview">
+  <nav class="nav print-hidden">
+    <div class="brand">Resume<span class="accent">.ai</span></div>
+    <ul>
+      <li><a href="builder.html">Edit</a></li>
+      <li><button class="btn" onclick="window.print()">Print / Save PDF</button></li>
+    </ul>
+  </nav>
+
+  <main class="resume container">
+    <section id="r-header" class="card pad">
+      <h1 id="r-name"></h1>
+      <p id="r-meta" class="muted"></p>
+      <p id="r-links" class="muted small"></p>
+    </section>
+
+    <section class="card pad">
+      <h2>Summary</h2>
+      <p id="r-summary"></p>
+    </section>
+
+    <section class="card pad">
+      <h2>Skills</h2>
+      <div id="r-skills" class="chips"></div>
+    </section>
+
+    <section class="card pad">
+      <h2>Experience</h2>
+      <div id="r-experience"></div>
+    </section>
+
+    <section class="card pad">
+      <h2>Education</h2>
+      <div id="r-education"></div>
+    </section>
+
+    <section class="card pad">
+      <h2>Projects</h2>
+      <div id="r-projects"></div>
+    </section>
+
+    <section class="grid-2">
+      <div class="card pad">
+        <h2>Certifications</h2>
+        <ul id="r-certs" class="bullets"></ul>
+      </div>
+      <div class="card pad">
+        <h2>Languages & Interests</h2>
+        <ul id="r-langs" class="bullets"></ul>
+        <ul id="r-interests" class="bullets"></ul>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

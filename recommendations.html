@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Career Match</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="index.html">Resume<span class="accent">Builder</span></a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="builder.html">Build Resume</a></li>
+      <li><a class="active" href="recommendations.html">Career Match</a></li>
+      <li><a href="candidate.html">Candidate</a></li>
+      <li><a href="hr.html">HR</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a class="btn" href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main class="container pad">
+    <h1>Role Recommendations</h1>
+    <p class="muted">Paste your skills to see overlap-based matches.</p>
+
+    <form id="match-form" class="form-grid">
+      <label class="row">Your Skills
+        <input id="userSkills" placeholder="Java, Spring, SQL, Docker" />
+      </label>
+      <button class="btn primary" type="submit">Match</button>
+    </form>
+
+    <section id="matches" class="grid-3 pad-top"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">© 2025 Resume Builder</div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
